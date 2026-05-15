@@ -1,0 +1,11 @@
+/* TEAM */
+Creator: Hydra Run
+Site: https://hydrarun.fit
+Twitter: @hydra.run
+
+/* THANKS */
+Runners worldwide
+
+/* SITE */
+Last update: 2026-05-15
+Standards: HTML5, CSS3
